@@ -1,0 +1,12 @@
+Símbolo         Valor Decimal   Valor Hexadecimal
+-------         -------------   -----------------
+VAR1                        0                   0
+VAR2                        1                   1
+RES                         2                   2
+OVF                         3                   3
+INICIO                      4                   4
+NAO_OVER                   14                   E
+OVERFLOW                   20                  14
+FIM                        24                  18
+OVFZERO                    25                  19
+OVFF                       26                  1A

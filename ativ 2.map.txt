@@ -1,0 +1,11 @@
+Símbolo         Valor Decimal   Valor Hexadecimal
+-------         -------------   -----------------
+START                       0                   0
+OVERFLOW8                  18                  12
+CONT                       22                  16
+VAR1                       23                  17
+VAR2                       24                  18
+RESULT8                    25                  19
+FLAGOVF8                   26                  1A
+ZERO                       27                  1B
+FFH                        28                  1C

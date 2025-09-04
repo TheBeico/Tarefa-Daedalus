@@ -1,0 +1,11 @@
+Símbolo         Valor Decimal   Valor Hexadecimal
+-------         -------------   -----------------
+N1                          0                   0
+N2                          1                   1
+RESULT                      2                   2
+CONTADOR                    3                   3
+UM                          4                   4
+ZERO                        5                   5
+INICIO                      6                   6
+LOOP                       14                   E
+FIM                        30                  1E

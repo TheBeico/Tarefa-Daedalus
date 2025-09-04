@@ -1,0 +1,4 @@
+Símbolo         Valor Decimal   Valor Hexadecimal
+-------         -------------   -----------------
+INICIO                      0                   0
+NOME_COMPLETO               1                   1
